@@ -3,6 +3,8 @@
 
 # Welcome to the Skywallet Hardware Development Kit wiki!
 
+![HDK_Specs](https://pbs.twimg.com/media/EG67UhFU0AIAAuM.jpg:large)
+
 ## Manual
 
 > TODO
