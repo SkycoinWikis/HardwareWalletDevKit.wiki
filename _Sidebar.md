@@ -1,7 +1,7 @@
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET HDK**](./)
 
 ***
-**Manual**\
+**Manual**
 > TODO
 ***
 **Support**\
