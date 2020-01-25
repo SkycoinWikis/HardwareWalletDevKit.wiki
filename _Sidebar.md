@@ -1,3 +1,4 @@
+![Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET HDK**](./)
 ***
 [**Github-Repository**](https://github.com/SkycoinProject/hardware-wallet)
