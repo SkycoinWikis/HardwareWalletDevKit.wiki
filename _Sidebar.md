@@ -18,3 +18,5 @@ Web Wallet\
 [Desktop Wallet](../../Skycoin/wiki/wallets-desktop)
 ***
 [**Store**](https://store.skycoin.com/products/skywallet-hdk)
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/HardwareWalletDevKit/wiki)
